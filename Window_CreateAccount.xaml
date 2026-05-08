@@ -1,0 +1,99 @@
+﻿<Window x:Class="OAIP_Labaratory_10.Window_CreateAccount"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:OAIP_Labaratory_10"
+        mc:Ignorable="d"
+        Title="Регистарция" Height="700" Width="400">
+    <Grid>
+        <Border CornerRadius="10" Background="#FFEBB57E" Margin="30,30,30,20">
+            <StackPanel>
+                <Label Content="Создать аккаунт"
+                    HorizontalAlignment="Center" 
+                    FontFamily="Arial" 
+                    FontSize="24" 
+                    FontWeight="Bold" 
+                    Margin="0,10,0,20" Foreground="White"/>
+                <Label Content="Фамилия" 
+                    FontFamily="Arial" 
+                    Margin="10,0,10,0" 
+                    FontWeight="Bold" 
+                    Foreground="White"/>
+                <TextBox Margin="10,5,10,5"
+                      x:Name="TB_SurnameCreate"/>
+                <Label Content="Имя" 
+                    FontFamily="Arial" 
+                    Margin="10,0,10,0" 
+                    FontWeight="Bold" 
+                    Foreground="White"/>
+                <TextBox Margin="10,5,10,5"
+                     x:Name="TB_NameCreate"/>
+                <Label Content="Email" 
+                    FontFamily="Arial" 
+                    Margin="10,0,10,0" 
+                    FontWeight="Bold" 
+                    Foreground="White"/>
+                <TextBox Margin="10,5,10,5"
+                      x:Name="TB_EmailCreate"/>
+                <Label Content="Пароль" 
+                    FontFamily="Arial" 
+                    Margin="10,0,10,0" 
+                    FontWeight="Bold" 
+                    Foreground="White"/>
+                <TextBox Margin="10,5,10,5"
+                    x:Name="TB_PasswordCreate"/>
+                <Label Content="Дата рождения" 
+                    FontFamily="Arial" 
+                    Margin="10,0,10,0" 
+                    FontWeight="Bold" 
+                    Foreground="White"/>
+                <TextBox Margin="10,5,10,5"
+                    x:Name="TB_DateOfBirthCreate"/>
+                <Label Content="Номер телефона" 
+                    FontFamily="Arial" 
+                    Margin="10,0,10,0" 
+                    FontWeight="Bold" 
+                    Foreground="White"/>
+                <TextBox Margin="10,5,10,5"
+                         x:Name="TB_PhoneCreate"/>
+                <Label Content="Направление искусства" 
+                    FontFamily="Arial" 
+                    Margin="10,0,10,0" 
+                    FontWeight="Bold" 
+                    Foreground="White"/>
+                <TextBox Margin="10,5,10,5"
+                    x:Name="TB_ArtDirectionCreate"/>
+                <Label Content="Дата первой выставки" 
+                    FontFamily="Arial" 
+                    Margin="10,0,10,0" 
+                    FontWeight="Bold" 
+                    Foreground="White"/>
+                <TextBox Margin="10,5,10,5"
+                     x:Name="TB_DateFirstExhibitionCreate"/>
+                <CheckBox Margin="10,10,10,0"
+                       Content="Администратор" 
+                       Foreground="#FFB00404" 
+                       FontWeight="Bold"
+                       x:Name="CB_AdminCreate"/>
+                <Button Content="Зарегистрироваться"
+                     FontFamily="Arial" 
+                     FontWeight="Bold" 
+                     FontSize="16"
+                     Padding="1,10,1,10"
+                     Margin="10,10,10,12" 
+                 Background="#FFB00404" 
+                 Foreground="White"
+                 Click="BTN_CreateAccount"/>
+                <TextBlock Margin="10,10,10,20" 
+                         FontFamily="Arial" 
+                         FontWeight="Bold"
+                        TextAlignment="Center">
+                 <Hyperlink 
+                 RequestNavigate="Hyperlink_RequestNavigate" NavigateUri="https://www.example.com"
+                     Foreground="#FFB00404">Есть аакаунта? Войти</Hyperlink>
+                </TextBlock>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>
